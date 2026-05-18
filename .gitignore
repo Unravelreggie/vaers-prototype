@@ -3,6 +3,7 @@ vaers.duckdb
 vaers.duckdb.*
 *.duckdb
 *.duckdb.tmp
+!sample_vaers.duckdb
 
 # Raw VAERS data archives and extracted yearly data
 AllVAERSDataCSVS/

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import csv
 import math
+import os
 from pathlib import Path
 
 import duckdb
@@ -28,7 +29,15 @@ from sklearn.preprocessing import OneHotEncoder
 
 
 ROOT = Path(__file__).resolve().parent
-DB_PATH = ROOT / "vaers.duckdb"
+DB_PATH_ENV = os.getenv("VAERS_DB_PATH")
+if DB_PATH_ENV:
+    DB_PATH = Path(DB_PATH_ENV)
+else:
+    DB_PATH = ROOT / "vaers.duckdb"
+    if not DB_PATH.exists():
+        DB_PATH = ROOT / "sample_vaers.duckdb"
+if not DB_PATH.is_absolute():
+    DB_PATH = ROOT / DB_PATH
 VAX_TYPE_MAP_PATH = ROOT / "vaers_vaccine_type_map.csv"
 
 
