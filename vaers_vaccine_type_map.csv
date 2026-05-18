@@ -1,0 +1,102 @@
+VAX_TYPE,VAX_DESCRIPTION_EN,VAX_DESCRIPTION_ZH
+6VAX-F,Diphtheria and tetanus toxoids and acellular pertussis adsorbed + inactivated poliovirus + hepatitis B + haemophilus B conjugate vaccine,白喉/破伤风/无细胞百日咳 + 灭活脊灰 + 乙肝 + Hib 联合疫苗
+ADEN,Adenovirus vaccine live oral type 7,腺病毒 7 型口服活疫苗
+ADEN_4_7,Adenovirus type 4 and 7 vaccine live oral,腺病毒 4 型和 7 型口服活疫苗
+ANTH,Anthrax vaccine,炭疽疫苗
+BCG,Bacillus Calmette-Guerin vaccine,卡介苗
+CEE,Central European encephalitis,中欧脑炎疫苗
+CHOL,Cholera vaccine,霍乱疫苗
+COVID19,Coronavirus 2019 vaccine,新冠病毒 2019 疫苗
+COVID19-2,"Coronavirus 2019 vaccine, bivalent",新冠病毒 2019 二价疫苗
+DF,Dengue fever vaccine,登革热疫苗
+DPIPV,Diphtheria pertussis + inactivated polio virus,白喉/百日咳 + 灭活脊灰疫苗
+DPP,Diphtheria/pertussis/polio oral live or inactivated not noted,白喉/百日咳/脊灰疫苗
+DT,"Diphtheria and tetanus toxoids, pediatric",儿童白喉和破伤风类毒素疫苗
+DTAP,Diphtheria and tetanus toxoids and acellular pertussis vaccine,白喉/破伤风/无细胞百日咳疫苗
+DTAPH,Diphtheria and tetanus toxoids and acellular pertussis vaccine + haemophilus B conjugate vaccine,白喉/破伤风/无细胞百日咳 + Hib 联合疫苗
+DTAPHEPBIP,Diphtheria and tetanus toxoids and acellular pertussis vaccine + hepatitis B + inactivated poliovirus vaccine,白喉/破伤风/无细胞百日咳 + 乙肝 + 灭活脊灰联合疫苗
+DTAPIPV,Diphtheria and tetanus toxoids and acellular pertussis vaccine + inactivated poliovirus vaccine,白喉/破伤风/无细胞百日咳 + 灭活脊灰联合疫苗
+DTAPIPVHIB,Diphtheria and tetanus toxoids and acellular pertussis vaccine + inactivated poliovirus vaccine + haemophilus B conjugate vaccine,白喉/破伤风/无细胞百日咳 + 灭活脊灰 + Hib 联合疫苗
+DTIPV,"Diphtheria and tetanus toxoids, pediatric + inactivated poliovirus vaccine",儿童白喉/破伤风 + 灭活脊灰联合疫苗
+DTOX,Diphtheria toxoid,白喉类毒素
+DTP,Diphtheria and tetanus toxoids and pertussis vaccine,白喉/破伤风/百日咳疫苗
+DTPHEP,Diphtheria tetanus pertussis + hepatitis B,白喉/破伤风/百日咳 + 乙肝联合疫苗
+DTPHIB,Diphtheria and tetanus toxoids and pertussis vaccine + haemophilus B conjugate vaccine,白喉/破伤风/百日咳 + Hib 联合疫苗
+DTPIHI,Diphtheria/tetanus/whole pertussis + inactivated polio virus + haemophilus influenza B,白喉/破伤风/全细胞百日咳 + 灭活脊灰 + Hib 联合疫苗
+DTPIPV,Diphtheria and tetanus toxoids and pertussis vaccine + inactivated poliovirus vaccine,白喉/破伤风/百日咳 + 灭活脊灰联合疫苗
+DTPPHIB,Diphtheria and tetanus toxoids and pertussis vaccine + inactivated poliovirus vaccine + haemophilus B conjugate vaccine tetanus toxoid conjugate,白喉/破伤风/百日咳 + 灭活脊灰 + Hib 联合疫苗
+DTPPVHBHPB,Diphtheria and tetanus toxoids and acellular pertussis inactivated poliovirus haemophilus B conjugate and hepatitis B vaccine,白喉/破伤风/无细胞百日咳 + 灭活脊灰 + Hib + 乙肝联合疫苗
+EBZR,Ebola Zaire vaccine,扎伊尔埃博拉疫苗
+FLU(H1N1),Influenza H1N1 monovalent,甲型 H1N1 流感单价疫苗
+FLU3,"Influenza virus vaccine, trivalent",三价流感疫苗
+FLU4,"Influenza virus vaccine, quadrivalent",四价流感疫苗
+FLUA3,"Influenza virus vaccine, trivalent, adjuvant",三价佐剂流感疫苗
+FLUA4,"Influenza virus vaccine, quadrivalent, adjuvant",四价佐剂流感疫苗
+FLUC3,"Influenza virus vaccine, trivalent, cell-culture-derived",三价细胞培养流感疫苗
+FLUC4,"Influenza virus vaccine, quadrivalent, cell-culture-derived",四价细胞培养流感疫苗
+FLUN(H1N1),Influenza H1N1 monovalent nasal spray,甲型 H1N1 流感鼻喷单价疫苗
+FLUN3,Influenza virus vaccine nasal spray,流感鼻喷疫苗
+FLUN4,Influenza virus vaccine quadrivalent nasal spray,四价流感鼻喷疫苗
+FLUR3,"Influenza virus vaccine, trivalent, recombinant",三价重组流感疫苗
+FLUR4,"Influenza virus vaccine, quadrivalent, recombinant",四价重组流感疫苗
+FLUX,"Influenza virus vaccine, unknown manufacturer",流感疫苗（厂家未知）
+FLUX(H1N1),"Influenza H1N1 monovalent, unknown manufacturer",甲型 H1N1 流感单价疫苗（厂家未知）
+H5N1,Pandemic flu vaccine,H5N1 大流行流感疫苗
+HBHEPB,Haemophilus B conjugate vaccine + hepatitis B,Hib + 乙肝联合疫苗
+HBPV,Haemophilus b polysaccharide vaccine,Hib 多糖疫苗
+HEP,Hepatitis B virus vaccine,乙肝疫苗
+HEPA,Hepatitis A,甲肝疫苗
+HEPAB,Hepatitis A + hepatitis B,甲肝 + 乙肝联合疫苗
+HEPATYP,Inactivated hepatitis A + typhoid polysaccharide vaccine adsorbed,灭活甲肝 + 伤寒多糖吸附疫苗
+HIBV,Haemophilus B conjugate vaccine,Hib 结合疫苗
+HPV2,Human papillomavirus bivalent,二价 HPV 疫苗
+HPV4,Human papillomavirus quadrivalent,四价 HPV 疫苗
+HPV9,Human papillomavirus 9-valent,九价 HPV 疫苗
+HPVX,Human papillomavirus no brand name,HPV 疫苗（无品牌名）
+IPV,Poliovirus vaccine inactivated,灭活脊灰疫苗
+JEV,"Japanese encephalitis virus vaccine, inactivated",灭活乙型脑炎疫苗
+JEV1,"Japanese encephalitis virus vaccine, inactivated",灭活乙型脑炎疫苗
+JEVX,Japanese encephalitis virus vaccine no brand name,乙型脑炎疫苗（无品牌名）
+LYME,Lyme disease vaccine,莱姆病疫苗
+MEA,Measles,麻疹疫苗
+MEN,Meningococcal polysaccharide vaccine,脑膜炎球菌多糖疫苗
+MENB,"Meningococcal group b vaccine, rDNA absorbed",B 群脑膜炎球菌疫苗
+MENHIB,Meningococcal conjugate + Hib,脑膜炎球菌结合 + Hib 联合疫苗
+MER,"Measles and rubella virus vaccine, live",麻疹/风疹活疫苗
+MM,"Measles and mumps virus vaccine, live",麻疹/腮腺炎活疫苗
+MMR,"Measles, mumps and rubella virus vaccine, live",麻疹/腮腺炎/风疹活疫苗
+MMRV,Measles mumps rubella and varicella vaccine live,麻疹/腮腺炎/风疹/水痘活疫苗
+MNC,Meningococcal conjugate vaccine,脑膜炎球菌结合疫苗
+MNQ,Meningococcal conjugate vaccine,脑膜炎球菌结合疫苗
+MNQHIB,Meningococcal groups C and Y + haemophilus B tetanus toxoid conjugate vaccine,C/Y 群脑膜炎球菌 + Hib 破伤风类毒素结合疫苗
+MU,"Mumps virus vaccine, live",腮腺炎活疫苗
+MUR,"Mumps and rubella virus vaccine, live",腮腺炎/风疹活疫苗
+OPV,"Poliovirus vaccine trivalent, live, oral",三价口服脊灰活疫苗
+PER,Pertussis vaccine,百日咳疫苗
+PLAGUE,Plague vaccine,鼠疫疫苗
+PNC,Pneumococcal 7-valent conjugate vaccine,7 价肺炎球菌结合疫苗
+PNC10,Pneumococcal 10-valent conjugate vaccine,10 价肺炎球菌结合疫苗
+PNC13,Pneumococcal 13-valent conjugate vaccine,13 价肺炎球菌结合疫苗
+PNC15,Pneumococcal 15-Valent conjugate vaccine,15 价肺炎球菌结合疫苗
+PNC20,Pneumococcal 20-Valent conjugate vaccine,20 价肺炎球菌结合疫苗
+PPV,"Pneumococcal vaccine, polyvalent",多价肺炎球菌疫苗
+RAB,Rabies virus vaccine,狂犬病疫苗
+RSV,Respiratory syncytial virus vaccine,呼吸道合胞病毒疫苗
+RUB,Rubella,风疹疫苗
+RV,"Rotavirus vaccine, live, oral, tetravalent",四价口服轮状病毒活疫苗
+RV1,"Rotavirus vaccine, live, oral",口服轮状病毒活疫苗
+RV5,"Rotavirus vaccine, live, oral, pentavalent",五价口服轮状病毒活疫苗
+RVX,Rotavirus no brand name,轮状病毒疫苗（无品牌名）
+SMALL,Smallpox vaccine,天花疫苗
+SMALLMNK,Smallpox + monkeypox vaccine,天花 + 猴痘疫苗
+SSEV,Spring/summer encephalitis vaccine,春夏脑炎疫苗
+TBE,Tick-borne encephalitis vaccine,蜱传脑炎疫苗
+TD,"Tetanus and diphtheria toxoids, adult",成人破伤风/白喉类毒素疫苗
+TDAP,"Tetanus toxoid, reduced diphtheria toxoid and acellular pertussis vaccine, adsorbed",破伤风/减量白喉/无细胞百日咳吸附疫苗
+TDAPIPV,Tetanus diphtheria and acellular pertussis and inactivated polio virus,破伤风/白喉/无细胞百日咳 + 灭活脊灰联合疫苗
+TTOX,Tetanus toxoid,破伤风类毒素
+TYP,Typhoid vaccine,伤寒疫苗
+UNK,Unknown vaccine type,未知疫苗类型
+VARCEL,Varivax-varicella virus live,水痘活疫苗
+VARZOS,Varicella-zoster vaccine,带状疱疹疫苗
+YF,Yellow fever vaccine,黄热病疫苗

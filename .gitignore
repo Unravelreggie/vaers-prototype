@@ -1,0 +1,28 @@
+# Local data products
+vaers.duckdb
+vaers.duckdb.*
+*.duckdb
+*.duckdb.tmp
+
+# Raw VAERS data archives and extracted yearly data
+AllVAERSDataCSVS/
+AllVAERSDataCSVS.zip
+2024/
+merged_vaers_tables/
+
+# MedDRA-derived local files may be license-restricted
+meddra_cache.xlsx
+meddra_pt_map.csv
+
+# Python/cache/runtime
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Local environments and editor files
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VAERS 疫苗不良事件检索与描述性统计 - Prototype</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #17202a;
+        --muted: #5c6875;
+        --line: #d9e0e7;
+        --panel: #f6f8fa;
+        --accent: #006b5f;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, "Microsoft YaHei", sans-serif;
+        color: var(--ink);
+        background: #ffffff;
+        line-height: 1.6;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        background: #ffffff;
+      }
+      .wrap {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 40px 24px;
+      }
+      .hero {
+        padding-top: 56px;
+        padding-bottom: 44px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 42px;
+        line-height: 1.15;
+        letter-spacing: 0;
+      }
+      h2 {
+        margin: 0 0 16px;
+        font-size: 24px;
+      }
+      p {
+        margin: 0 0 14px;
+      }
+      .lead {
+        max-width: 880px;
+        font-size: 18px;
+        color: var(--muted);
+      }
+      .meta {
+        margin-top: 22px;
+        color: var(--ink);
+        font-weight: 700;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .panel {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px;
+        background: var(--panel);
+      }
+      .panel h3 {
+        margin: 0 0 8px;
+        font-size: 17px;
+      }
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      .notice {
+        border-left: 4px solid var(--accent);
+        padding: 14px 16px;
+        background: #eef7f5;
+        color: #173f39;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+      }
+      @media (max-width: 860px) {
+        h1 { font-size: 32px; }
+        .grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap hero">
+        <h1>VAERS 疫苗不良事件检索与描述性统计 - Prototype</h1>
+        <p class="lead">
+          面向药物警戒（Pharmacovigilance, PV）与疫苗安全监测的 VAERS 可视化原型，用于验证数据结构、分析路径和行业需求。当前页面为公开展示入口，完整 Streamlit 分析应用需要 Python 后端与本地构建的 VAERS DuckDB 数据库。
+        </p>
+        <p class="meta">张潇远 “Reginald” - 北京科兴生物制品有限公司</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="wrap">
+        <h2>原型目标</h2>
+        <div class="grid">
+          <div class="panel">
+            <h3>数据检索</h3>
+            <p>按疫苗类型、疫苗名称、厂家、年份、性别、年龄和地区筛选 VAERS 报告。</p>
+          </div>
+          <div class="panel">
+            <h3>药物警戒分析</h3>
+            <p>围绕自发报告数据进行 PT 频数、人群分布、地域分布、趋势和严重结局探索。</p>
+          </div>
+          <div class="panel">
+            <h3>信号与建模</h3>
+            <p>提供 ROR、PRR、EBGM/MGPS 风格指标和 Random Forest 探索分析路径。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <h2>希望获取的行业反馈</h2>
+        <ul>
+          <li>PV 团队在信号检测、个案审阅和定期安全性评估中最常用的筛选条件。</li>
+          <li>自发报告数据库中哪些图表最适合安全信号初筛和风险沟通。</li>
+          <li>是否需要加入 case series review、叙述文本检索、批号聚类或重复报告识别。</li>
+          <li>是否需要导出信号评估摘要、病例列表、亚组分层表或监管问询材料。</li>
+        </ul>
+      </section>
+
+      <section class="wrap">
+        <div class="notice">
+          本工具是方法验证和需求访谈原型，不用于直接判定因果关系或真实发生率。所有信号和模型结果都应结合医学判断、报告质量、重复报告可能性、背景发生率、暴露量和进一步验证研究解释。
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        Email: <a href="mailto:reggiezhang9719@gmail.com">reggiezhang9719@gmail.com</a>
+        · GitHub: <a href="https://github.com/Unravelreggie">github.com/Unravelreggie</a>
+      </div>
+    </footer>
+  </body>
+</html>
